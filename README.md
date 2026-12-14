@@ -8,10 +8,11 @@ Information Technology student at the **University of Central Florida (UCF)** (E
 
 | Project | Description | Stack |
 | --- | --- | --- |
+| **[KPR Lab v2 (`kprlab-v2`)](https://github.com/criscanales/kprlab-v2)** | Unified multi-title esports prop intelligence web app combining CS2, Valorant, and Call of Duty live boards, a cross-game Poisson-Binomial slip builder, and a verified SQLite/Supabase Postgres track record. | Python, FastAPI, Supabase Postgres, HTML/CSS/JS |
 | **[KPR Lab (`cs2-prop-intelligence`)](https://github.com/criscanales/cs2-prop-intelligence)** | Full-stack CS2 player prop analytics platform with LightGBM Poisson/Negative-Binomial & Beta-Binomial models, Platt calibration, correlated Monte Carlo slip EV, SQLite CLV tracking, and a packaged desktop app. | Python, LightGBM, Streamlit, SQLite, PyInstaller |
+| **[COD Prop Edge (`cod-prop-edge`)](https://github.com/criscanales/cod-prop-edge)** | PrizePicks + Underdog Call of Duty League (CDL) prop analytics with Pinnacle moneylines, Breaking Point stats, Supabase Postgres/SQLite persistence, cross-app tags, and a Negative-Binomial line stepper. | Python, FastAPI, PostgreSQL/SQLite, HTML/CSS/JS |
+| **[Val Prop Edge (`val-prop-edge`)](https://github.com/criscanales/val-prop-edge)** | PrizePicks + Underdog Valorant (VCT) prop analytics with Pinnacle moneylines, VLR.gg role stats, Supabase Postgres/SQLite persistence, cross-app tags, and a Negative-Binomial line stepper. | Python, FastAPI, PostgreSQL/SQLite, HTML/CSS/JS |
 | **[RL Prop Edge (`rl-prop-edge`)](https://github.com/criscanales/rl-prop-edge)** *(In Development)* | Selective PrizePicks Rocket League (RLCS) prop analytics anchored by live Pinnacle moneylines and Pro Cards replay stats with automated 30-min polling. | Python, FastAPI, Uvicorn, HTML/CSS/JS |
-| **[COD Prop Edge (`cod-prop-edge`)](https://github.com/criscanales/cod-prop-edge)** *(In Development)* | Selective PrizePicks Call of Duty League (CDL) prop analytics anchored by live Pinnacle moneylines and role-aware Breaking Point stats. | Python, FastAPI, Uvicorn, HTML/CSS/JS |
-| **[Val Prop Edge (`val-prop-edge`)](https://github.com/criscanales/val-prop-edge)** *(In Development)* | Selective PrizePicks Valorant (VCT) prop analytics anchored by live Pinnacle moneylines and agent-role-aware VLR.gg stats. | Python, FastAPI, Uvicorn, HTML/CSS/JS |
 
 ---
 
@@ -19,7 +20,7 @@ Information Technology student at the **University of Central Florida (UCF)** (E
 
 - **Languages:** Python, Java, C, C++, SQL, HTML, CSS, JavaScript
 - **Frameworks & Data:** FastAPI, Uvicorn, Streamlit, Pandas, NumPy, SciPy, scikit-learn, LightGBM, Plotly, pytest
-- **IT & Systems:** Linux, macOS, Git/GitHub, SQLite, REST APIs, GitHub Actions, Render
+- **IT & Systems:** Linux, macOS, Git/GitHub, PostgreSQL (Supabase), SQLite, REST APIs, GitHub Actions, Render
 
 ---
 
