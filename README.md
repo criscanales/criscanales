@@ -1,22 +1,38 @@
-# 👋 Hi, I’m @criscanales
+# Hi, I'm Cristian Canales (@criscanales)
 
-## 👀 I’m interested in ...
-I'm deeply interested in software development, particularly in creating robust and efficient systems. I have a passion for learning new technologies and constantly improving my skills.
+Information Technology student at the **University of Central Florida (UCF)** (Expected **Spring 2028**) building data-driven analytics platforms, real-time API pipelines, and web apps.
 
-## 🌱 I’m currently learning ...
-I'm currently learning advanced concepts in Java and C++ as part of my coursework. Additionally, I'm exploring web development with JavaScript frameworks like React, and diving into machine learning using Python.
+---
 
-## 💞️ I’m looking to collaborate on ...
-I'm looking to collaborate on open-source projects, especially those involving system-level programming or complex algorithmic challenges. If you have an interesting project or need help, feel free to reach out!
+## Featured Projects
 
-## 📫 How to reach me ...
-You can reach me via email at criscanalespena@gmail.com
+| Project | Description | Stack |
+| --- | --- | --- |
+| **[KPR Lab (`cs2-prop-intelligence`)](https://github.com/criscanales/cs2-prop-intelligence)** | Full-stack CS2 player prop analytics platform with LightGBM Poisson/Negative-Binomial & Beta-Binomial models, Platt calibration, correlated Monte Carlo slip EV, SQLite CLV tracking, and a packaged desktop app. | Python, LightGBM, Streamlit, SQLite, PyInstaller |
+| **[RL Prop Edge (`rl-prop-edge`)](https://github.com/criscanales/rl-prop-edge)** *(In Development)* | Selective PrizePicks Rocket League (RLCS) prop analytics anchored by live Pinnacle moneylines and Pro Cards replay stats with automated 30-min polling. | Python, FastAPI, Uvicorn, HTML/CSS/JS |
+| **[COD Prop Edge (`cod-prop-edge`)](https://github.com/criscanales/cod-prop-edge)** *(In Development)* | Selective PrizePicks Call of Duty League (CDL) prop analytics anchored by live Pinnacle moneylines and role-aware Breaking Point stats. | Python, FastAPI, Uvicorn, HTML/CSS/JS |
+| **[Val Prop Edge (`val-prop-edge`)](https://github.com/criscanales/val-prop-edge)** *(In Development)* | Selective PrizePicks Valorant (VCT) prop analytics anchored by live Pinnacle moneylines and agent-role-aware VLR.gg stats. | Python, FastAPI, Uvicorn, HTML/CSS/JS |
 
-## 😄 Pronouns:
-My pronouns are he/him.
+---
 
-## ⚡ Fun fact:
-I love music and photography. 
+## Tech Stack
 
-## 🎓 Education:
-I'm currently pursuing a Bachelor's degree in Computer Science at the University of Central Florida (UCF) and will be graduating in 2026. Through my studies, I've become proficient in Java and C++, and I'm continuously expanding my knowledge in various other programming languages and technologies.
+- **Languages:** Python, Java, C, C++, SQL, HTML, CSS, JavaScript
+- **Frameworks & Data:** FastAPI, Uvicorn, Streamlit, Pandas, NumPy, SciPy, scikit-learn, LightGBM, Plotly, pytest
+- **IT & Systems:** Linux, macOS, Git/GitHub, SQLite, REST APIs, GitHub Actions, Render
+
+---
+
+## Education & Community
+
+- **University of Central Florida (UCF)** — B.S. in Information Technology *(Expected Spring 2028)*
+- **Valencia College** — A.A. *(Fall 2023 – Summer 2025)*
+- **Knight Hacks (UCF)** — Member *(2025 – Present)*
+
+---
+
+## Connect & Interests
+
+- **Email:** criscanalespena@gmail.com
+- **Pronouns:** he/him
+- **Interests:** Applied ML, sports & esports analytics, backend/IT systems, music, and photography
